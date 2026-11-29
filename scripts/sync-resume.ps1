@@ -13,9 +13,9 @@ function Write-Log($msg) {
 
 try {
   # Browsers save re-downloads as "Resume (1).pdf" if Resume.pdf already exists,
-  # so take the newest of Resume.pdf / Resume (N).pdf.
+  # so take the newest of [Samuel Turner ]Resume.pdf / Resume (N).pdf.
   $newest = Get-ChildItem -Path $downloads -File -ErrorAction SilentlyContinue |
-    Where-Object { $_.Name -match '^Resume( \(\d+\))?\.pdf$' } |
+    Where-Object { $_.Name -match '^(Samuel Turner )?Resume( \(\d+\))?\.pdf$' } |
     Sort-Object LastWriteTime -Descending |
     Select-Object -First 1
   if (-not $newest) { exit 0 }
