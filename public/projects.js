@@ -14,7 +14,6 @@ const PROJECTS = [
   {
     title: "Front Wheel Hub - Aztec Baja SAE",
     date: "2026",
-    link: { text: "Design and Analysis Document", url: "https://docs.google.com/document/d/1h5J4Y049qhrv9gAKvjsVQRw1gDm4BPb-f--DrF9E1Yo/view" },
     description: [
       "Designed by Samuel Turner, San Diego State University.",
 
